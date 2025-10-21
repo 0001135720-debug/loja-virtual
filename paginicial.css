@@ -1,0 +1,29 @@
+.img {
+    padding: 0px;
+    margin-left: 250px;
+    background-color: rgb(233, 147, 161);
+}
+
+header {
+    background-color: #ecb9dc;
+    padding-top: 0;
+    margin-top: 0;
+    background-color: #ecb9dc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 150px;
+}
+
+
+
+a {
+    margin-left: 50px;
+    margin-right: 200px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+}
